@@ -9,6 +9,12 @@ Meta Description: <140-160 characters, contains the focus keyword, one benefit, 
 
 ## <H2>
 
+## <Question H2 or H3, answered in its first 1-2 sentences>
+
+| <Option> | <Dimension> | <Dimension> | Best for |
+|---|---|---|---|
+(one comparison table where the topic has options: 4-8 rows)
+
 ### 1. <Numbered H3>
 
 <2 developed paragraphs, then a colon lead-in and "Label: explanation" bullets>
@@ -21,9 +27,9 @@ Meta Description: <140-160 characters, contains the focus keyword, one benefit, 
 
 <Callback to the opening, the deciding factor in fresh words, brand proof, a warm and specific invitation, real contact details>
 
-## FAQs   (only if requested)
-1. <question>
-<answer first, then one supporting detail>
+## FAQs   (5-8 questions by default for informational blogs; skip only if the brief says so)
+1. <question the body does not already answer: alternatives, risks, cost, aftercare, "can I...">
+<answer first, then one supporting detail; about 40-70 words>
 
 ---
 Sources (for the editor, not for publishing):

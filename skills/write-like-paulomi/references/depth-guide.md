@@ -90,8 +90,19 @@ Every list item should be a label plus a specific explanation, with a reason or 
 Cut ceremony, not substance:
 
 - Keep the intro to two paragraphs if space is tight.
-- Explain fewer items well rather than list many thinly. Five strong H3s beat eight thin ones.
+- Develop 4-5 core items in the body rather than eight thin ones. But "fewer items" does not mean fewer **topics**: a searcher's neighbouring questions (quantity, care, substitutes, risks, alternatives) still need an answer somewhere. Put them in the compact layer, which means a table row, a one-line bullet or an FAQ (`seo.md` section 1, step 4, and section 7). Breadth comes from the compact layer, depth from the core items.
 - One sharp sentence of mechanism beats a paragraph of generic benefit.
+
+## 5b. Process and options (for any procedure, product or service)
+
+Brand-led drafts tend to jump straight to the headline (cost, price, the product). A reader who is still deciding needs the ground before it. Cover these in order, compactly where space is tight:
+
+1. **What is involved.** Describe the process in plain steps: what happens, in what order, how long it takes and what the reader will notice. Name the real parts of it (for a surgery, the incision, the pocket, the duration; for a product, how it is made or used).
+2. **Why people choose it.** Name 3-4 of the reader's own reasons in their words, before the brand's reasons ("clothes not fitting well", "discomfort with padded bras").
+3. **The taxonomy.** List every dimension on which the options differ (types, shapes, sizes, techniques, placements, materials, sub-varieties). Give each its options and one line on when to choose which. A table suits this. Naming only two or three dimensions, or one option out of four, is the commonest gap.
+4. **The client's signature methods and products.** Read the client site for named techniques, product lines or processes (for example, a clinic's own technique names). Explain each in one or two sentences and link it. These are also what a generic competitor cannot copy.
+5. **Alternatives and the full risk range.** Mention the non-product alternative honestly, and list the whole risk range with its likelihood where a source gives it, not a single risk. For healthcare, follow `corpus-findings.md` section 11 as well.
+6. **A usable checklist.** Where the reader will act (get a quote, compare suppliers, place an order), give a "what a good quote or offer includes" list, itemised exactly. This is the practical piece that brand-led drafts do well, so keep it.
 
 ## 6. Information density checklist (for about 1000 words)
 
@@ -102,4 +113,8 @@ Cut ceremony, not substance:
 - 1 decision rule ("If ..., choose ...")
 - 1 worked example or set of numbers in context
 - Answers to at least 2 of the searcher's next questions
+- Coverage map built, with 10-15 of its queries touched (core, compact or FAQ)
+- Every option dimension named (types, techniques, sizes, placements), not just the two or three most obvious
+- A "what is involved" passage and the reader's own reasons, before any cost or sales angle
+- An FAQ block of 5-8 questions that does not repeat the body
 - No filler sentences

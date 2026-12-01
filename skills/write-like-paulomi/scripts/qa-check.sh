@@ -58,6 +58,17 @@ rep($bul>=3?"PASS":"WARN", "$bul bullet or numbered points (briefs ask for bulle
 my $lab=()=$body=~/^\s*[-*•]\s+(?:\*\*)?[A-Z][^:\n*]{1,45}:(?:\*\*)?\s/mg;
 rep(($bul==0||$lab>0)?"PASS":"WARN", "$lab bullets use a \"Label:\" lead-in");
 
+# 3b. Coverage and answer-engine format (blogs): FAQ block, question headings, a comparison table
+if ($type eq "blog") {
+  my ($faq) = $t =~ /^#+\s*(?:FAQs?|Frequently Asked[^\n]*)\s*\n(.*?)(?=^-{3,}\s*$|^Sources\b|^Editor notes|\z)/msi;
+  my $nq = defined $faq ? scalar(() = $faq =~ /^\s*(?:\d+[.)]|#{3,4}|\*\*)\s*.*\?/mg) : 0;
+  rep($nq>=5?"PASS":"WARN", "FAQ block has $nq question(s) (aim 5-8 for an informational blog; skip only if the brief says no FAQs)");
+  my $qh = scalar(grep { /\?\s*$/ } (@h2,@h3,@h4));
+  rep($qh>=2?"PASS":"WARN", "$qh question-form heading(s) (aim 2-3, each answered in its first sentence or two)");
+  my $tbl = () = $body =~ /^\s*\|.*\|\s*\n\s*\|\s*:?-{2,}/mg;
+  rep($tbl>=1?"PASS":"WARN", "$tbl comparison table(s) (add one wherever the topic has options, types, sizes or X vs Y)");
+}
+
 # 4. Metas
 if (defined $mt) { my $n=length $mt; rep($n>=50&&$n<=60?"PASS":($n>=40&&$n<=65?"WARN":"FAIL"), "Meta title $n chars (aim 50-60)"); rep(cnt($kre,$mt)?"PASS":"WARN","Focus keyword in meta title") if $kre; }
 else { rep($type eq "press"?"WARN":"FAIL","Meta Title line missing"); }

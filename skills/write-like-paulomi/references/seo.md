@@ -12,7 +12,17 @@ A team member often sends only a topic ("UTW - shuttering ply sizes blog"). Buil
    - "[keyword] in [city]" for local clients (Kolkata schools, a Gurugram clinic)
    - a buyer-intent or "People also ask" phrasing
 3. **Semantic terms.** List the related words the top results use (for shuttering ply: formwork, pours, de-shuttering, phenolic film, BWP, IS:4990). Covering these matters more than repeating the focus keyword.
-4. **People also ask.** Note 3-5 questions. They become H3s or FAQs.
+4. **Coverage map (the long tail).** A reader who searches the focus keyword also has a dozen neighbouring questions, and each one is a query your piece can win or lose. Build the map from "People also ask", related searches, autocomplete and the headings of the top 5 pages. Then list every sub-question under these heads, skipping any that do not apply:
+   - what it is, how it works and what is involved (the steps, the process, the duration)
+   - why people choose it (the reader's own reasons)
+   - the types, variants, techniques, sizes or quantities, and how to choose between them
+   - cost and what drives it
+   - X versus Y comparisons and alternatives
+   - risks, limits and myths
+   - care, aftercare, maintenance or recovery
+   - substitutions and "can I..." questions
+
+   Mark each item **core** (its own developed H2 or H3), **compact** (a table row or one short bullet) or **FAQ** (a 40-70-word answer). Aim to touch 10-15 of these queries in a 1,000-word piece. The body stays deep on the core items, and the compact layer and the FAQs carry the breadth.
 
 State every keyword you inferred in the hand-over note.
 
@@ -46,6 +56,15 @@ State every keyword you inferred in the hand-over note.
 
 The first H2 after the intro answers the core query in 2-4 sentences, starting with the answer rather than a preamble. This is the one place in a piece where she defines early: the definition follows the reader-first intro, it does not replace it.
 
+### Built for answer engines
+
+Google's "People also ask" and AI answer engines lift short, self-contained answers, so give them a format they can lift without losing her voice:
+- Make at least 2-3 H2s or H3s questions the reader would really type ("How much yarn do I need for a pair of socks?"). Answer in the first 1-2 sentences (about 40-60 words), then develop it in her usual paragraphs.
+- Add one comparison table wherever the topic has options (types, sizes, X versus Y, procedures). Use 4-8 rows and 3-4 columns, and end with a "best for" or "choose this when" row.
+- Put options and steps in "Label: explanation" lists.
+- Cite one authoritative source in the text (a regulator, a standards body, a manufacturer sheet). A traceable fact is what makes an answer engine trust the passage.
+- Keep what the brand-led drafts already do well: brand credibility in the intro and a specific call to action in the close. Breadth must never push these out.
+
 ## 6. Links
 
 - Link the first natural mention of the focus keyword to the client's most relevant page (product, service or collection). Find that page during research.
@@ -54,7 +73,13 @@ The first H2 after the intro answers the core query in 2-4 sentences, starting w
 
 ## 7. FAQs
 
-Use FAQs only when the brief asks for them or the search results show strong "People also ask" demand. Answer in the first sentence, then add one supporting detail. Format: numbered questions, not "Q1:".
+Add an FAQ block to every informational blog (how-to, guide, cost, comparison, health or product explainer) unless the brief says not to. Skip it for press releases, features, LinkedIn articles and web pages.
+
+- **Count:** 5-8 questions.
+- **Which questions:** the "FAQ" and "compact" items from the coverage map that the body does not already answer: alternatives, the full range of risks or limits, cost and timing, aftercare, "can I..." questions. Do not repeat a body section.
+- **Answer shape:** the answer comes in the first sentence, then one supporting detail. About 40-70 words each, with no filler.
+- **Format:** numbered questions, not "Q1:".
+- **Word count:** `qa-check.sh` stops counting the body at the FAQ heading, so FAQs sit outside the 1,000-word cap. That is where the long tail goes.
 
 ## 8. Helpful-content signals
 

@@ -78,7 +78,25 @@ Fix every FAIL before delivering. `qa-check.sh` fails any 8-word run copied from
 - **No AI-detector guarantee.** No writer or model can promise a pass. The skill controls what detectors and editors react to: generic phrasing, flat rhythm and thin information.
 - **Brand facts age.** Facts in the corpus and client profiles are leads. Verify them on the live client site.
 
+## What the editors' feedback taught us
+
+Two AI drafts (a fingering-yarn blog and a breast-implant cost blog) were compared with the human versions. The AI drafts won on **brand credibility, a specific call to action, a sharper quote checklist and a source-backed fact**. They lost on **coverage and answer-engine format**:
+
+- They answered the core definition and the sales angle, but missed neighbouring searches: quantity, care, substitutes, wraps per inch, alternatives, breastfeeding, the full risk range.
+- They skipped the "what is involved" explanation and the reader's own reasons, and went straight to cost.
+- They named two or three option dimensions where the human blog named all of them (implant types, shapes, profiles, incision types, four placements, the clinic's signature techniques).
+- They had no question headings with direct answers, a thinner comparison table and a thin or missing FAQ, so Google's "People also ask" and AI answer engines had less to lift.
+
+The cause was in the skill's own rules: "explain fewer items well", "FAQs only if requested" and "note 3-5 questions". Version 1.2.0 keeps the depth rule for the body but adds breadth through a compact layer (table, bullets, FAQ). It also makes the coverage map, the answer-engine format and the process-and-options passage standard steps.
+
 ## Changelog
+
+- **1.2.0**
+  - Added the coverage map (`seo.md` section 1) and the "Built for answer engines" format.
+  - FAQs are now the default for informational blogs: 5-8 questions outside the body word count.
+  - Added the process-and-options passage (`depth-guide.md` section 5b) and extra checklist items.
+  - `qa-check.sh` now warns on blogs with no FAQ block, no question headings or no comparison table.
+  - The output template gained a question heading and a comparison table.
 
 - **1.1.0**
   - Packaged the complete knowledge base (references, 16 client profiles, 126-piece corpus, three scripts, output template). The original v1 zip held only a stub `SKILL.md`, so the skill pointed at files that did not exist.

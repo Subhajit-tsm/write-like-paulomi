@@ -80,7 +80,7 @@ A wrong number on a client blog damages the client, so the rule is **no source, 
 - **Topic facts.** 3-6 authoritative sources (standards bodies, government, manufacturer sheets) for every definition, standard, process, regulation or statistic. Keep a fact log of each claim and its source URL.
 - **Unverifiable claims:** rewrite the sentence without the claim. If a client claim is essential, keep it with `[CONFIRM: ...]` and list it in the hand-over note. Never invent statistics, testimonials, client names or awards. Lab figures need the study, trade-remedy history needs the official notice, and named customers need the client's permission.
 
-Then follow `references/depth-guide.md` to turn the facts into meaning: the mechanism, the trade-off, one myth and fact, one decision rule.
+Then build the **coverage map** (`seo.md` section 1, step 4): every neighbouring question a searcher has, marked core, compact or FAQ. Read the headings of the top 5 pages for this. A draft that answers only the core definition and the sales angle loses the long-tail searches, and those are most of the traffic. Then follow `references/depth-guide.md` to turn the facts into meaning: the mechanism, the trade-off, one myth and fact, one decision rule, and for any procedure, product or service the process-and-options passage in its section 5b.
 
 ### Step 4. Plan
 - **Reader:** name one specific reader (a site engineer, a rice retailer in Assam, a Kolkata parent at admission time, a woman who has quietly lived with back pain for years). Write everything to that person.
@@ -94,8 +94,8 @@ Then follow `references/depth-guide.md` to turn the facts into meaning: the mech
   4. the brand section
   5. an action-led closing H2
 
-  Give every promise in the title its own H2. "People also ask" questions become H3s or FAQs.
-- **Depth:** 4-5 main points in 1,000 words, each developed over about 2 paragraphs, rather than 7-8 thin ones.
+  Give every promise in the title its own H2. Make 2-3 headings real questions, each answered in its first sentence or two (`seo.md`, "Built for answer engines"). Where the topic has options, plan one comparison table.
+- **Depth and breadth:** 4-5 core points in the body, each developed over about 2 paragraphs, rather than 7-8 thin ones. Carry the rest of the coverage map in a table, short bullets and a 5-8 question FAQ block (`seo.md` section 7), which sits outside the body word count.
 
 ### Step 5. Draft in her voice
 Follow `references/writing-principles.md` (how she builds explanations; section 0 first) and `references/voice.md` (her numbers and sentence parts). The essentials:
@@ -155,7 +155,7 @@ Fix every FAIL. Fix WARN, LOW and HIGH rows unless you have a reason, and state 
 ### Step 8. Hand over
 Deliver the document in the `assets/output-template.md` format, saved as `<client>-<slug>.md` in the user's working folder unless they say otherwise. Include:
 - Meta Title, Meta Description and the body
-- FAQs, if requested
+- FAQs (5-8 questions, by default for informational blogs; skip only if the brief says so)
 - the sources for the editor
 - the hand-over note: assumptions, [CONFIRM] items, brand facts that changed, angle overlap, the check summary, body word count and keyword count
 
@@ -198,6 +198,9 @@ When checking a host-format piece:
 - [ ] There are 4-5 main points, each developed. Each technical point covers what it means, its effect, what goes wrong and what to check.
 - [ ] The brand appears 3-5 times, including 1-2 advisory lines in the body and a warm, specific close, with nothing invented.
 - [ ] The answer-first section answers the core query plainly.
+- [ ] The coverage map is built and 10-15 of its queries are answered somewhere (body, table or FAQ), including every option dimension, not just the obvious ones.
+- [ ] Answer-engine format: 2-3 question headings with direct answers, a comparison table where there are options, a 5-8 question FAQ that does not repeat the body.
+- [ ] The process, the reader's own reasons and the full risk range come before the cost or sales angle. Brand credibility and a specific CTA are still there.
 - [ ] The keyword placement is correct, the focus keyword is bolded at key mentions, and its first mention links to the client page.
 - [ ] Every number and brand claim traces to the fact log, the client site or a `[CONFIRM]` flag.
 - [ ] All three checks are clean, or each exception is explained in the hand-over note.
