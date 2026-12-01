@@ -1,0 +1,7 @@
+﻿{
+  "name": "write-like-paulomi",
+  "version": "1.1.0",
+  "description": "Write publish-ready, SEO-optimised content the way Paulomi (ThinkSurf Media's content writer) writes it, from a full brief or a one-line topic. Researches the client site and search results, writes in her measured voice, humanizes the draft and runs three scripted checks (SEO and structure, AI tells, sentence fingerprint). Backed by 126 of her real pieces and 16 client profiles.",
+  "author": { "name": "ThinkSurf Media" },
+  "keywords": ["content", "seo", "copywriting", "humanizer", "thinksurf"]
+}
